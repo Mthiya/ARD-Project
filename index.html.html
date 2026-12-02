@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR Distributors (Pty) Ltd | Food Distribution Specialists</title>
+    <meta name="description" content="AR Distributors (Pty) Ltd is a leading food distribution company specializing in the sourcing, supply, and distribution of quality meat products and food commodities throughout South Africa and selected African markets.">
+
+    <!-- Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        forest: {
+                            950: '#08100B',
+                            900: '#0F1D14',
+                            800: '#16291D',
+                            700: '#1F3B2A',
+                        },
+                        amberbrand: {
+                            400: '#FFC72C',
+                            500: '#FFB800',
+                            600: '#D89600',
+                        },
+                        alabaster: '#F8FAF8',
+                        sage: '#EEF4F0',
+                        footerdark: '#111111',
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        /* CSS3 Custom Properties & Design Tokens */
+        :root {
+            --bg-forest-950: #09120C;
+            --bg-forest-900: #0F1D14;
+            --bg-forest-800: #16291D;
+            --bg-forest-700: #1F3A29;
+            --logo-container: #0D1B12;
+            --accent-amber: #FFB800;
+            --accent-amber-light: #FFC83B;
+            --accent-amber-dark: #D99800;
+            --surface-alabaster: #F8FAF8;
+            --surface-sage: #EEF4F0;
+            --surface-footer: #111111;
+            --text-primary: #142018;
+            --transition-base: 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        /* Base typography and smooth horizontal overflow protection */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--surface-alabaster);
+            color: var(--text-primary);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Subtle geometric grid background for Hero section */
+        .hero-surface {
+            background-color: var(--bg-forest-900);
+            background-image:
+                radial-gradient(circle at 86% 20%, rgba(255, 184, 0, 0.14) 0%, transparent 42%),
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 100% 100%, 44px 44px, 44px 44px;
+        }
+
+        /* Pure CSS checkmark indicator */
+        .check-badge {
+            width: 22px;
+            height: 22px;
+            border-radius: 9999px;
+            background-color: rgba(255, 184, 0, 0.16);
+            border: 1.5px solid var(--accent-amber);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .check-badge::after {
+            content: '';
+            width: 5px;
+            height: 9px;
+            border-right: 2px solid var(--accent-amber);
+            border-bottom: 2px solid var(--accent-amber);
+            transform: rotate(42deg);
+            margin-top: -1px;
+        }
+
+        /* Subtle elevation hover transition for cards */
+        .surface-card {
+            transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+        }
+
+        .surface-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 26px -12px rgba(15, 29, 20, 0.14);
+        }
+    </style>
+
+    <!-- Embedded JSON Data Layer (Catalog, Pathways, Values, Services & Industries) -->
+    <script id="ard-site-data" type="application/json">
+        {
+            "storefrontUrl": "https://www.otpromarketplace.biz/store/ar-distributors/",
+            "pillars": [
+                {
+                    "title": "Reliable Supply",
+                    "description": "Consistent product availability to keep your business operating efficiently."
+                },
+                {
+                    "title": "Competitive Pricing",
+                    "description": "Strategic sourcing provides cost-effective solutions without compromising quality."
+                },
+                {
+                    "title": "National & Regional Reach",
+                    "description": "Distribution capabilities across South Africa and selected African markets."
+                },
+                {
+                    "title": "Industry Expertise",
+                    "description": "Knowledge and experience supporting retailers, wholesalers, and the food service industry."
+                }
+            ],
+            "values": [
+                {
+                    "number": "01",
+                    "title": "Quality",
+                    "description": "We are committed to sourcing and distributing products that meet the highest industry standards."
+                },
+                {
+                    "number": "02",
+                    "title": "Integrity",
+                    "description": "We conduct business with honesty, transparency, and professionalism."
+                },
+                {
+                    "number": "03",
+                    "title": "Reliability",
+                    "description": "We deliver products consistently, on time, and at competitive prices."
+                },
+                {
+                    "number": "04",
+                    "title": "Customer Focus",
+                    "description": "We build long-term relationships by understanding and meeting our customers' specific requirements."
+                },
+                {
+                    "number": "05",
+                    "title": "Excellence",
+                    "description": "We continuously improve our operations, logistics, and service delivery."
+                }
+            ],
+            "categories": [
+                {
+                    "code": "01",
+                    "name": "Meat Products",
+                    "items": [
+                        "Beef",
+                        "Chicken",
+                        "Lamb",
+                        "Pork",
+                        "Frozen Meat Products",
+                        "Processed Meats",
+                        "Portion-Controlled Products",
+                        "Bulk Food Service Cuts"
+                    ],
+                    "onlineNote": "Standard cartons, poultry cases & processed meat packs available online.",
+                    "bulkNote": "Full-pallet meat loads, portion-controlled specs, and recurring butchery or food service contracts are quoted directly through our trade desk."
+                },
+                {
+                    "code": "02",
+                    "name": "Frozen Foods",
+                    "items": [
+                        "Frozen Vegetables",
+                        "Frozen Poultry",
+                        "Frozen Seafood",
+                        "Frozen Convenience Products"
+                    ],
+                    "onlineNote": "Standard frozen cases & convenience packs available online.",
+                    "bulkNote": "Palletized frozen shipments and cold-chain volume deliveries for supermarkets, wholesalers, and institutional kitchens."
+                },
+                {
+                    "code": "03",
+                    "name": "Dry Goods & Grocery",
+                    "items": [
+                        "Rice",
+                        "Flour",
+                        "Cooking Oils",
+                        "Sugar",
+                        "Salt",
+                        "Spices",
+                        "Canned Products",
+                        "Food Service Essentials"
+                    ],
+                    "onlineNote": "Standard bags, tins & cooking oil cases available online.",
+                    "bulkNote": "Full-pallet commodity loads, wholesale cash & carry supply, and cross-border export allocations across selected African markets."
+                },
+                {
+                    "code": "04",
+                    "name": "Hospitality & Catering Supplies",
+                    "items": [
+                        "Restaurant Products",
+                        "Catering Ingredients",
+                        "Food Service Solutions",
+                        "Bulk Supply Programs"
+                    ],
+                    "onlineNote": "Standard restaurant & catering packs available online.",
+                    "bulkNote": "Scheduled bulk supply programs and tailored food service ingredients for hotels, lodges, restaurants, and caterers."
+                }
+            ],
+            "services": [
+                {
+                    "title": "Food Distribution",
+                    "description": "Reliable delivery solutions to retailers, wholesalers, restaurants, and food service operators.",
+                    "featured": false
+                },
+                {
+                    "title": "Supply Chain Management",
+                    "description": "Efficient procurement and inventory management to ensure uninterrupted supply.",
+                    "featured": false
+                },
+                {
+                    "title": "Retail Supply",
+                    "description": "Supporting major retailers and independent stores with quality food products and dependable stock availability.",
+                    "featured": false
+                },
+                {
+                    "title": "Food Service Supply",
+                    "description": "Tailored supply solutions for restaurants, hotels, caterers, schools, hospitals, and institutional clients.",
+                    "featured": false
+                },
+                {
+                    "title": "Export & Regional Distribution",
+                    "description": "Supplying products into selected African markets through trusted logistics networks.",
+                    "featured": true
+                }
+            ],
+            "industries": [
+                {
+                    "name": "Retail",
+                    "accent": "forest",
+                    "sectors": [
+                        "SPAR",
+                        "Checkers",
+                        "Boxer",
+                        "Independent Retailers",
+                        "Supermarkets"
+                    ]
+                },
+                {
+                    "name": "Food Service",
+                    "accent": "amber",
+                    "sectors": [
+                        "Restaurants",
+                        "Hotels",
+                        "Lodges",
+                        "Fast Food Chains",
+                        "Catering Companies"
+                    ]
+                },
+                {
+                    "name": "Wholesale",
+                    "accent": "forest",
+                    "sectors": [
+                        "Cash & Carry Stores",
+                        "Food Wholesalers",
+                        "Distributors"
+                    ]
+                },
+                {
+                    "name": "Institutional",
+                    "accent": "amber",
+                    "sectors": [
+                        "Hospitals",
+                        "Schools",
+                        "Government Facilities",
+                        "Industrial Catering Operations"
+                    ]
+                }
+            ],
+            "guarantees": [
+                "Quality Assured Products",
+                "Reliable Distribution Network",
+                "Competitive Pricing",
+                "Consistent Supply",
+                "National and Regional Coverage",
+                "Food Safety and Compliance Standards",
+                "Dedicated Customer Service",
+                "Strategic Supplier Partnerships"
+            ]
+        }
+    </script>
+</head>
+<body class="antialiased selection:bg-amberbrand-500 selection:text-forest-900">
+
+    <!-- ===================================================================== -->
+    <!-- HEADER: Logo flush top-left + single-row navigation + right actions   -->
+    <!-- ===================================================================== -->
+    <header id="home" class="sticky top-0 z-50 bg-forest-900 border-b border-white/10">
+        <div class="w-full pr-4 sm:pr-6 lg:pr-8 pl-0">
+            <div class="flex items-center justify-between h-20 gap-4">
+
+                <!-- Far Top-Left Brand Logo (dark green container #0D1B12, amber circle + AR, AR DISTRIBUTORS + (PTY) LTD) -->
+                <a href="#home" class="flex items-center gap-3 pl-3 sm:pl-4 pr-4 h-full bg-[#0D1B12] hover:bg-forest-800 transition-colors shrink-0 focus:outline-none" aria-label="AR Distributors (Pty) Ltd Home">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full border-2 border-[#FFB800] flex items-center justify-center bg-[#0D1B12] shrink-0">
+                        <span class="font-display font-extrabold text-[#FFB800] text-sm sm:text-base tracking-tight leading-none">AR</span>
+                    </div>
+                    <div class="flex flex-col leading-none">
+                        <span class="font-display font-extrabold text-white text-base sm:text-lg tracking-wide whitespace-nowrap">
+                            AR DISTRIBUTORS
+                        </span>
+                        <span class="font-display font-bold text-[#FFB800] text-[10px] sm:text-[11px] tracking-[0.18em] mt-1 whitespace-nowrap">
+                            (PTY) LTD
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Single-row Desktop Navigation Links -->
+                <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-6 text-sm font-medium text-gray-200 whitespace-nowrap">
+                    <a href="#home" class="hover:text-amberbrand-500 transition-colors py-1">Home</a>
+                    <a href="#how-to-order" class="hover:text-amberbrand-500 transition-colors py-1">How to Order</a>
+                    <a href="#products" class="hover:text-amberbrand-500 transition-colors py-1">Products</a>
+                    <a href="#services" class="hover:text-amberbrand-500 transition-colors py-1">Services</a>
+                    <a href="#industries" class="hover:text-amberbrand-500 transition-colors py-1">Industries</a>
+                    <a href="#about" class="hover:text-amberbrand-500 transition-colors py-1">About</a>
+                    <a href="#quote" class="hover:text-amberbrand-500 transition-colors py-1">Quote</a>
+                </nav>
+
+                <!-- Right Action Buttons & Mobile Menu Toggle -->
+                <div class="flex items-center gap-2.5 shrink-0">
+                    <a href="https://www.otpromarketplace.biz/store/ar-distributors/" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center justify-center px-3.5 py-2 rounded-lg border border-amberbrand-500/70 text-amberbrand-400 hover:bg-amberbrand-500/10 font-display font-bold text-xs uppercase tracking-wider whitespace-nowrap transition-colors">
+                        Shop Standard Packs &nearr;
+                    </a>
+                    <button type="button" onclick="scrollToQuote('quote')" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg bg-amberbrand-500 hover:bg-amberbrand-400 text-forest-900 font-display font-bold text-xs sm:text-sm whitespace-nowrap transition-colors">
+                        Request a Quote
+                    </button>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-toggle" type="button" aria-label="Open Navigation Menu" aria-expanded="false" class="xl:hidden p-2.5 rounded-lg text-white hover:bg-white/10 focus:outline-none">
+                        <span class="block w-5 h-0.5 bg-amberbrand-500 mb-1.5"></span>
+                        <span class="block w-5 h-0.5 bg-white mb-1.5"></span>
+                        <span class="block w-5 h-0.5 bg-amberbrand-500"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Collapsible Navigation Drawer for smaller screens -->
+        <div id="mobile-drawer" class="hidden xl:hidden bg-forest-800 border-t border-white/10 px-4 py-5 space-y-2">
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-sm font-medium text-gray-100">
+                <a href="#home" onclick="closeDrawer()" class="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-amberbrand-500">Home</a>
+                <a href="#how-to-order" onclick="closeDrawer()" class="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-amberbrand-500">How to Order</a>
+                <a href="#products" onclick="closeDrawer()" class="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-amberbrand-500">Products</a>
+                <a href="#services" onclick="closeDrawer()" class="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-amberbrand-500">Services</a>
+                <a href="#industries" onclick="closeDrawer()" class="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-amberbrand-500">Industries</a>
+                <a href="#about" onclick="closeDrawer()" class="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-amberbrand-500">About</a>
+                <a href="#quote" onclick="closeDrawer()" class="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-amberbrand-500">Quote</a>
+            </div>
+            <div class="pt-3 border-t border-white/10 flex flex-col sm:flex-row gap-2.5">
+                <a href="https://www.otpromarketplace.biz/store/ar-distributors/" target="_blank" rel="noopener noreferrer" onclick="closeDrawer()" class="w-full py-2.5 px-4 rounded-lg border border-amberbrand-500/70 text-amberbrand-400 font-display font-bold text-xs uppercase tracking-wider text-center">
+                    Shop Standard Packs &nearr;
+                </a>
+                <button type="button" onclick="scrollToQuote('quote'); closeDrawer();" class="w-full py-2.5 px-4 rounded-lg bg-amberbrand-500 text-forest-900 font-display font-bold text-sm text-center">
+                    Request a Quote
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===================================================================== -->
+        <!-- 1. HOMEPAGE HERO BANNER & 4 KEY PILLARS                             -->
+        <!-- ===================================================================== -->
+        <section class="hero-surface text-white border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-16 sm:pt-20 sm:pb-20">
+                <div class="max-w-4xl">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-amberbrand-500/40 mb-6">
+                        <span class="w-2 h-2 rounded-full bg-amberbrand-500"></span>
+                        <span class="font-display font-bold text-xs uppercase tracking-[0.14em] text-amberbrand-400">
+                            AR Distributors (Pty) Ltd &bull; South Africa &amp; Africa
+                        </span>
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.1] text-white mb-5">
+                        Your Trusted Food <span class="text-amberbrand-500">Distribution Partner</span>
+                    </h1>
+
+                    <p class="text-lg sm:text-xl font-semibold text-amberbrand-400 mb-4 leading-snug">
+                        Quality Meat Products and Food Solutions Delivered Across South Africa and Africa.
+                    </p>
+
+                    <p class="text-base sm:text-lg text-gray-300 max-w-3xl leading-relaxed mb-8">
+                        Supplying retailers, wholesalers, restaurants, hospitality groups, and food service operators with reliable products, competitive pricing, and dependable delivery.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3.5">
+                        <button type="button" onclick="scrollToQuote('quote')" class="px-6 py-4 rounded-xl bg-amberbrand-500 hover:bg-amberbrand-400 text-forest-900 font-display font-extrabold text-sm sm:text-base tracking-wide transition-colors text-center shadow-md">
+                            Request a Quote
+                        </button>
+                        <button type="button" onclick="scrollToQuote('customer')" class="px-6 py-4 rounded-xl bg-forest-800 hover:bg-forest-700 text-white border border-amberbrand-500/60 font-display font-bold text-sm sm:text-base tracking-wide transition-colors text-center">
+                            Become a Customer
+                        </button>
+                        <a href="https://www.otpromarketplace.biz/store/ar-distributors/" target="_blank" rel="noopener noreferrer" class="px-6 py-4 rounded-xl bg-white/5 hover:bg-white/10 text-amberbrand-400 border border-white/20 hover:border-amberbrand-500 font-display font-bold text-sm sm:text-base tracking-wide transition-colors text-center">
+                            Order Standard Packs Online &nearr;
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4 Pillars Strip (Rendered from JSON via ES6+) -->
+                <div id="hero-pillars-grid" class="mt-14 pt-10 border-t border-white/15 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 2. HOMEPAGE WELCOME, ABOUT US, VISION & MISSION + VALUES            -->
+        <!-- ===================================================================== -->
+        <section id="about" class="py-20 lg:py-24 bg-alabaster">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+                <!-- Welcome & About Us Split -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                    <!-- Welcome Block -->
+                    <div class="lg:col-span-5 bg-white rounded-2xl p-8 border border-gray-200/90 shadow-sm">
+                        <div class="flex items-center gap-2.5 mb-3">
+                            <span class="w-7 h-1 bg-amberbrand-500 rounded-full"></span>
+                            <span class="font-display font-extrabold text-xs uppercase tracking-[0.16em] text-forest-700">Welcome</span>
+                        </div>
+                        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-forest-900 tracking-tight mb-4">
+                            Welcome to AR Distributors
+                        </h2>
+                        <div class="space-y-4 text-gray-700 text-sm sm:text-base leading-relaxed">
+                            <p>
+                                AR Distributors is a trusted supplier of quality meat products, frozen foods, and food commodities across South Africa and Africa.
+                            </p>
+                            <p>
+                                With extensive industry expertise and a strong logistics network, we help retailers, restaurants, wholesalers, and food service operators maintain consistent stock levels through reliable supply partnerships.
+                            </p>
+                            <p>
+                                Our commitment to quality, service excellence, and customer satisfaction makes us the preferred distribution partner for businesses seeking dependable food supply solutions.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- About Us Block -->
+                    <div class="lg:col-span-7 bg-sage rounded-2xl p-8 sm:p-10 border border-forest-900/10">
+                        <div class="flex items-center gap-2.5 mb-3">
+                            <span class="w-7 h-1 bg-amberbrand-500 rounded-full"></span>
+                            <span class="font-display font-extrabold text-xs uppercase tracking-[0.16em] text-forest-800">About Us</span>
+                        </div>
+                        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-forest-900 tracking-tight mb-5">
+                            Sourcing, Supply &amp; Distribution Across Southern &amp; Selected African Markets
+                        </h2>
+                        <div class="space-y-4 text-gray-800 text-sm sm:text-base leading-relaxed">
+                            <p>
+                                AR Distributors is a leading food distribution company specializing in the sourcing, supply, and distribution of quality meat products and food commodities throughout South Africa and selected African markets.
+                            </p>
+                            <p>
+                                We partner with manufacturers, processors, retailers, wholesalers, restaurants, hospitality groups, butcheries, and food service operators to deliver high-quality products at competitive prices while maintaining the highest standards of food safety, reliability, and customer service.
+                            </p>
+                            <p>
+                                Our extensive distribution network enables us to efficiently supply businesses of all sizes, ensuring consistent product availability and dependable delivery across diverse markets.
+                            </p>
+                            <p class="font-medium text-forest-900">
+                                At AR Distributors, we are committed to building long-term partnerships through trust, integrity, and exceptional service.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vision & Mission Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="surface-card bg-forest-900 text-white rounded-2xl p-8 border border-forest-800">
+                        <span class="inline-block px-3 py-1 rounded-md bg-amberbrand-500 text-forest-900 font-display font-extrabold text-xs uppercase tracking-wider mb-4">
+                            Our Vision
+                        </span>
+                        <h3 class="font-display font-extrabold text-2xl text-white mb-3">
+                            Trusted Continental Distribution
+                        </h3>
+                        <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                            To become one of Africa's most trusted food distribution partners, providing quality products, efficient supply chain solutions, and outstanding customer service across the continent.
+                        </p>
+                    </div>
+
+                    <div class="surface-card bg-white text-forest-900 rounded-2xl p-8 border-2 border-forest-900/15">
+                        <span class="inline-block px-3 py-1 rounded-md bg-sage text-forest-900 font-display font-extrabold text-xs uppercase tracking-wider mb-4">
+                            Our Mission
+                        </span>
+                        <h3 class="font-display font-extrabold text-2xl text-forest-900 mb-3">
+                            Value Through Reliable Sourcing
+                        </h3>
+                        <p class="text-gray-700 text-sm sm:text-base leading-relaxed">
+                            To deliver premium food products through reliable sourcing, innovative distribution solutions, and strategic partnerships that create value for our customers, suppliers, and communities.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 5 Numbered Values (Rendered from JSON via ES6+) -->
+                <div>
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <span class="w-7 h-1 bg-amberbrand-500 rounded-full"></span>
+                        <span class="font-display font-extrabold text-xs uppercase tracking-[0.16em] text-forest-700">Our Values</span>
+                    </div>
+                    <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-forest-900 tracking-tight mb-7">
+                        Principles That Guide Every Delivery
+                    </h3>
+                    <div id="values-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 3. HOW TO ORDER & CATALOG SPLIT (#how-to-order)                       -->
+        <!-- ===================================================================== -->
+        <section id="how-to-order" class="py-20 lg:py-24 bg-sage border-y border-forest-900/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-12">
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <span class="w-7 h-1 bg-amberbrand-500 rounded-full"></span>
+                        <span class="font-display font-extrabold text-xs uppercase tracking-[0.16em] text-forest-800">How To Order</span>
+                    </div>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest-900 tracking-tight mb-4">
+                        Catalog Split: Standard Online Packs vs. Bulk &amp; Pallet Quotes
+                    </h2>
+                    <p class="text-gray-700 text-base sm:text-lg leading-relaxed">
+                        Order standard boxes, bags, cases, and packs directly online, or submit a tailored quote request for custom bulk, pallet, and contract orders.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+                    <!-- Pathway 01 Card -->
+                    <div class="surface-card bg-white rounded-2xl p-8 sm:p-10 border-2 border-forest-900/15 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-3 mb-5">
+                                <span class="px-3.5 py-1.5 rounded-lg bg-forest-900 text-amberbrand-500 font-display font-extrabold text-xs uppercase tracking-wider">
+                                    AR Distributors Online Store
+                                </span>
+                                <span class="font-display font-bold text-xs uppercase tracking-wider text-forest-700">
+                                    Pathway 01
+                                </span>
+                            </div>
+
+                            <h3 class="font-display font-extrabold text-2xl text-forest-900 mb-3">
+                                Standard Box, Bag, Case &amp; Pack Orders
+                            </h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
+                                Ideal for fast replenishment of standard pack sizes across meat products, frozen foods, dry goods, and hospitality staples.
+                            </p>
+
+                            <div class="bg-alabaster rounded-xl p-5 border border-gray-200 mb-6">
+                                <p class="font-display font-extrabold text-xs uppercase tracking-wider text-forest-900 mb-3">
+                                    WHAT'S AVAILABLE ONLINE:
+                                </p>
+                                <ul class="space-y-2.5 text-sm text-gray-700">
+                                    <li class="flex items-center gap-2.5">
+                                        <span class="w-2 h-2 rounded-full bg-amberbrand-500 shrink-0"></span>
+                                        <span>Standard meat cartons, poultry boxes &amp; processed meat packs</span>
+                                    </li>
+                                    <li class="flex items-center gap-2.5">
+                                        <span class="w-2 h-2 rounded-full bg-amberbrand-500 shrink-0"></span>
+                                        <span>Frozen vegetable, seafood, poultry &amp; convenience cases</span>
+                                    </li>
+                                    <li class="flex items-center gap-2.5">
+                                        <span class="w-2 h-2 rounded-full bg-amberbrand-500 shrink-0"></span>
+                                        <span>Standard bags &amp; containers of rice, flour, cooking oil, sugar, salt &amp; spices</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="flex flex-wrap gap-2.5 mb-8">
+                                <span class="px-3.5 py-2 rounded-full bg-sage border border-forest-900/10 text-xs font-display font-bold text-forest-900">
+                                    Transparent Pack Pricing
+                                </span>
+                                <span class="px-3.5 py-2 rounded-full bg-amberbrand-500/20 border border-amberbrand-500/50 text-xs font-display font-extrabold text-forest-900">
+                                    Secure Checkout &mdash; Instant card &amp; EFT payment
+                                </span>
+                                <span class="px-3.5 py-2 rounded-full bg-sage border border-forest-900/10 text-xs font-display font-bold text-forest-900">
+                                    Fast Order Dispatch
+                                </span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <a href="https://www.otpromarketplace.biz/store/ar-distributors/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center px-6 py-4 rounded-xl bg-forest-900 hover:bg-forest-800 text-amberbrand-500 font-display font-extrabold text-sm sm:text-base tracking-wide transition-colors">
+                                Shop Standard Packs Online &nearr;
+                            </a>
+                            <p class="text-xs text-gray-500 text-center mt-2.5">
+                                Redirects to AR Distributors' official online storefront powered by OTpro Marketplace.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Pathway 02 Card -->
+                    <div class="surface-card bg-forest-900 text-white rounded-2xl p-8 sm:p-10 border-2 border-forest-800 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-3 mb-5">
+                                <span class="px-3.5 py-1.5 rounded-lg bg-amberbrand-500 text-forest-900 font-display font-extrabold text-xs uppercase tracking-wider">
+                                    Direct Quote Desk
+                                </span>
+                                <span class="font-display font-bold text-xs uppercase tracking-wider text-amberbrand-400">
+                                    Pathway 02
+                                </span>
+                            </div>
+
+                            <h3 class="font-display font-extrabold text-2xl text-white mb-3">
+                                Custom Bulk, Pallet &amp; Contract Supply
+                            </h3>
+                            <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-6">
+                                Designed for retailers, wholesalers, hospitality groups, institutions, and regional buyers requiring pallet volumes, custom cuts, or scheduled supply agreements.
+                            </p>
+
+                            <div class="bg-forest-800 rounded-xl p-5 border border-white/10 mb-6">
+                                <p class="font-display font-extrabold text-xs uppercase tracking-wider text-amberbrand-400 mb-3">
+                                    ROUTED TO OUR QUOTE DESK:
+                                </p>
+                                <ul class="space-y-2.5 text-sm text-gray-200">
+                                    <li class="flex items-center gap-2.5">
+                                        <span class="w-2 h-2 rounded-full bg-amberbrand-500 shrink-0"></span>
+                                        <span>Full-pallet, multi-pallet &amp; bulk commodity orders</span>
+                                    </li>
+                                    <li class="flex items-center gap-2.5">
+                                        <span class="w-2 h-2 rounded-full bg-amberbrand-500 shrink-0"></span>
+                                        <span>Portion-controlled meats, bulk food service cuts &amp; catering programs</span>
+                                    </li>
+                                    <li class="flex items-center gap-2.5">
+                                        <span class="w-2 h-2 rounded-full bg-amberbrand-500 shrink-0"></span>
+                                        <span>Recurring retail/institutional contracts &amp; selected African market supply</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="flex flex-wrap gap-2.5 mb-8">
+                                <span class="px-3.5 py-2 rounded-full bg-white/5 border border-white/15 text-xs font-display font-bold text-amberbrand-400">
+                                    Volume &amp; Pallet Pricing
+                                </span>
+                                <span class="px-3.5 py-2 rounded-full bg-white/5 border border-white/15 text-xs font-display font-bold text-white">
+                                    Tailored Supply Contracts
+                                </span>
+                                <span class="px-3.5 py-2 rounded-full bg-white/5 border border-white/15 text-xs font-display font-bold text-white">
+                                    National &amp; Regional Logistics
+                                </span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <button type="button" onclick="scrollToQuote('quote', 'Full Pallet / Multi-Pallet Load')" class="w-full inline-flex items-center justify-center px-6 py-4 rounded-xl bg-amberbrand-500 hover:bg-amberbrand-400 text-forest-900 font-display font-extrabold text-sm sm:text-base tracking-wide transition-colors">
+                                Request a Quote &darr;
+                            </button>
+                            <p class="text-xs text-gray-400 text-center mt-2.5">
+                                Jump directly to the Request a Quote form for bulk, pallet, and contract pricing.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 4. INTERACTIVE FILTERABLE PRODUCT PORTFOLIO (#products)                -->
+        <!-- ===================================================================== -->
+        <section id="products" class="py-20 lg:py-24 bg-alabaster">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-8">
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <span class="w-7 h-1 bg-amberbrand-500 rounded-full"></span>
+                        <span class="font-display font-extrabold text-xs uppercase tracking-[0.16em] text-forest-700">Products</span>
+                    </div>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest-900 tracking-tight mb-4">
+                        Product Portfolio
+                    </h2>
+                    <p class="text-gray-600 text-base sm:text-lg leading-relaxed">
+                        AR Distributors supplies a wide range of food products across four core categories—available as standard online packs or quoted in bulk and pallets.
+                    </p>
+                </div>
+
+                <!-- Filter Tabs -->
+                <div class="flex flex-wrap gap-2.5 mb-10" role="tablist" aria-label="Filter Products by Category">
+                    <button type="button" data-filter="all" class="product-filter-btn px-5 py-2.5 rounded-lg font-display font-bold text-sm bg-forest-900 text-amberbrand-500 transition-colors">
+                        All Categories
+                    </button>
+                    <button type="button" data-filter="Meat Products" class="product-filter-btn px-5 py-2.5 rounded-lg font-display font-bold text-sm bg-white text-forest-900 border border-gray-300 hover:border-forest-900 transition-colors">
+                        Meat Products
+                    </button>
+                    <button type="button" data-filter="Frozen Foods" class="product-filter-btn px-5 py-2.5 rounded-lg font-display font-bold text-sm bg-white text-forest-900 border border-gray-300 hover:border-forest-900 transition-colors">
+                        Frozen Foods
+                    </button>
+                    <button type="button" data-filter="Dry Goods & Grocery" class="product-filter-btn px-5 py-2.5 rounded-lg font-display font-bold text-sm bg-white text-forest-900 border border-gray-300 hover:border-forest-900 transition-colors">
+                        Dry Goods &amp; Grocery
+                    </button>
+                    <button type="button" data-filter="Hospitality & Catering Supplies" class="product-filter-btn px-5 py-2.5 rounded-lg font-display font-bold text-sm bg-white text-forest-900 border border-gray-300 hover:border-forest-900 transition-colors">
+                        Hospitality &amp; Catering Supplies
+                    </button>
+                </div>
+
+                <!-- Product Cards Container (Rendered from JSON via ES6+) -->
+                <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8"></div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 5. SERVICES (#services) & INDUSTRIES WE SERVE (#industries)           -->
+        <!-- ===================================================================== -->
+        <section id="services" class="py-20 lg:py-24 bg-white border-t border-gray-200/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Services Header -->
+                <div class="max-w-3xl mb-12">
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <span class="w-7 h-1 bg-amberbrand-500 rounded-full"></span>
+                        <span class="font-display font-extrabold text-xs uppercase tracking-[0.16em] text-forest-700">Our Services</span>
+                    </div>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest-900 tracking-tight mb-4">
+                        End-to-End Distribution &amp; Supply Solutions
+                    </h2>
+                    <p class="text-gray-600 text-base sm:text-lg leading-relaxed">
+                        Reliable procurement, inventory coordination, and national/regional delivery tailored to your business operations.
+                    </p>
+                </div>
+
+                <!-- Services Grid (Rendered from JSON via ES6+) -->
+                <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20"></div>
+
+                <!-- Industries We Serve -->
+                <div id="industries" class="pt-4">
+                    <div class="max-w-3xl mb-10">
+                        <div class="flex items-center gap-2.5 mb-3">
+                            <span class="w-7 h-1 bg-amberbrand-500 rounded-full"></span>
+                            <span class="font-display font-extrabold text-xs uppercase tracking-[0.16em] text-forest-700">Industries We Serve</span>
+                        </div>
+                        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest-900 tracking-tight">
+                            Supporting Diverse Commercial &amp; Institutional Sectors
+                        </h2>
+                    </div>
+
+                    <!-- Industries Grid (Rendered from JSON via ES6+) -->
+                    <div id="industries-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 6. 8 GUARANTEES & CONTACT / QUOTE / BECOME A CUSTOMER (#quote)      -->
+        <!-- ===================================================================== -->
+        <section id="quote" class="py-20 lg:py-24 bg-forest-900 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- 8 Guarantees Banner (Rendered from JSON via ES6+) -->
+                <div class="bg-forest-800 border border-white/10 rounded-2xl p-8 sm:p-10 mb-14">
+                    <div class="mb-6">
+                        <span class="font-display font-extrabold text-xs uppercase tracking-[0.16em] text-amberbrand-400 block mb-1">
+                            Why Choose AR Distributors?
+                        </span>
+                        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white">
+                            8 Commitments Behind Every Order
+                        </h2>
+                    </div>
+                    <div id="guarantees-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+                </div>
+
+                <!-- Contact Summary + Tabbed Request a Quote / Become a Customer Form -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+                    <!-- Left Contact Details -->
+                    <div class="lg:col-span-5 space-y-5">
+                        <div>
+                            <span class="font-display font-extrabold text-xs uppercase tracking-[0.16em] text-amberbrand-400 block mb-2">
+                                Contact Us
+                            </span>
+                            <h2 class="font-display font-extrabold text-3xl text-white tracking-tight mb-3">
+                                AR Distributors
+                            </h2>
+                            <p class="font-display font-semibold text-amberbrand-400 text-base mb-2">
+                                Food Distribution Specialists
+                            </p>
+                            <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                                Partner with us for dependable food supply, bulk pallet pricing, or customer account onboarding across South Africa and selected African markets.
+                            </p>
+                        </div>
+
+                        <div class="bg-forest-800 rounded-2xl p-6 border border-white/10 space-y-4 text-sm">
+                            <div>
+                                <span class="text-xs font-display font-bold uppercase tracking-wider text-gray-400 block">Location</span>
+                                <span class="text-white font-medium mt-0.5 block">South Africa</span>
+                            </div>
+                            <div>
+                                <span class="text-xs font-display font-bold uppercase tracking-wider text-gray-400 block">Email</span>
+                                <a href="mailto:sales@ardistributors.co.za" class="text-amberbrand-400 hover:text-amberbrand-300 font-semibold mt-0.5 inline-block">
+                                    sales@ardistributors.co.za
+                                </a>
+                            </div>
+                            <div>
+                                <span class="text-xs font-display font-bold uppercase tracking-wider text-gray-400 block">Telephone</span>
+                                <span class="text-white font-medium mt-0.5 block">+27 XX XXX XXXX</span>
+                            </div>
+                            <div>
+                                <span class="text-xs font-display font-bold uppercase tracking-wider text-gray-400 block">Website</span>
+                                <a href="https://www.ardistributors.co.za" target="_blank" rel="noopener noreferrer" class="text-amberbrand-400 hover:text-amberbrand-300 font-semibold mt-0.5 inline-block">
+                                    www.ardistributors.co.za
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="p-5 rounded-xl bg-white/5 border-l-4 border-l-amberbrand-500">
+                            <p class="font-display font-bold text-amberbrand-400 text-base">
+                                &ldquo;Delivering Quality Foods. Building Trusted Partnerships.&rdquo;
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Right Tabbed Form Card -->
+                    <div class="lg:col-span-7 bg-alabaster text-forest-900 rounded-2xl p-6 sm:p-10 shadow-xl">
+
+                        <!-- Mode Tabs -->
+                        <div class="grid grid-cols-2 gap-2 p-1.5 rounded-xl bg-sage border border-forest-900/10 mb-6" role="tablist">
+                            <button type="button" id="tab-btn-quote" onclick="setFormMode('quote')" class="py-3 px-4 rounded-lg font-display font-bold text-sm bg-forest-900 text-amberbrand-500 transition-colors">
+                                Request a Quote
+                            </button>
+                            <button type="button" id="tab-btn-customer" onclick="setFormMode('customer')" class="py-3 px-4 rounded-lg font-display font-bold text-sm text-forest-900 hover:bg-white/70 transition-colors">
+                                Become a Customer
+                            </button>
+                        </div>
+
+                        <!-- Online Store Banner Inside Quote/Customer Section -->
+                        <div class="mb-6 p-4 rounded-xl bg-sage border border-forest-900/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <p class="text-xs sm:text-sm text-forest-900 font-medium">
+                                Ordering standard boxes, bags, or cases? Checkout immediately on our official online store.
+                            </p>
+                            <a href="https://www.otpromarketplace.biz/store/ar-distributors/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-forest-900 hover:bg-forest-800 text-amberbrand-500 font-display font-bold text-xs uppercase tracking-wider whitespace-nowrap text-center transition-colors">
+                                Shop Online &nearr;
+                            </a>
+                        </div>
+
+                        <h3 id="quote-form-title" class="font-display font-extrabold text-2xl text-forest-900 mb-1">
+                            Request a Bulk or Trade Quote
+                        </h3>
+                        <p id="quote-form-subtitle" class="text-sm text-gray-600 mb-6">
+                            Submit your product requirements, order volume, and delivery details for a tailored quote.
+                        </p>
+
+                        <form id="trade-form" class="space-y-4" novalidate>
+                            <input type="hidden" id="form-mode-value" name="mode" value="Request a Quote">
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="company-input" class="block text-xs font-display font-bold uppercase tracking-wider text-forest-900 mb-1.5">
+                                        Company / Business Name *
+                                    </label>
+                                    <input type="text" id="company-input" name="company" required placeholder="e.g. Highveld Food Market" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-sm text-forest-900 focus:outline-none focus:border-forest-900">
+                                </div>
+
+                                <div>
+                                    <label for="name-input" class="block text-xs font-display font-bold uppercase tracking-wider text-forest-900 mb-1.5">
+                                        Contact Name *
+                                    </label>
+                                    <input type="text" id="name-input" name="contactName" required placeholder="Full name" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-sm text-forest-900 focus:outline-none focus:border-forest-900">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="email-input" class="block text-xs font-display font-bold uppercase tracking-wider text-forest-900 mb-1.5">
+                                        Email Address *
+                                    </label>
+                                    <input type="email" id="email-input" name="email" required placeholder="buyer@business.co.za" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-sm text-forest-900 focus:outline-none focus:border-forest-900">
+                                </div>
+
+                                <div>
+                                    <label for="phone-input" class="block text-xs font-display font-bold uppercase tracking-wider text-forest-900 mb-1.5">
+                                        Phone Number *
+                                    </label>
+                                    <input type="tel" id="phone-input" name="phone" required placeholder="+27 XX XXX XXXX" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-sm text-forest-900 focus:outline-none focus:border-forest-900">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="category-select" class="block text-xs font-display font-bold uppercase tracking-wider text-forest-900 mb-1.5">
+                                        Product Category
+                                    </label>
+                                    <select id="category-select" name="category" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-sm text-forest-900 focus:outline-none focus:border-forest-900">
+                                        <option value="Meat Products">Meat Products</option>
+                                        <option value="Frozen Foods">Frozen Foods</option>
+                                        <option value="Dry Goods & Grocery">Dry Goods &amp; Grocery</option>
+                                        <option value="Hospitality & Catering Supplies">Hospitality &amp; Catering Supplies</option>
+                                        <option value="Multiple Categories">Multiple Categories</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="volume-select" class="block text-xs font-display font-bold uppercase tracking-wider text-forest-900 mb-1.5">
+                                        Supply / Volume Tier
+                                    </label>
+                                    <select id="volume-select" name="volume" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-sm text-forest-900 focus:outline-none focus:border-forest-900">
+                                        <option value="Full Pallet / Multi-Pallet Load">Full Pallet / Multi-Pallet Load</option>
+                                        <option value="Bulk Food Service / Catering">Bulk Food Service / Catering</option>
+                                        <option value="Retail / Wholesale Supply">Retail / Wholesale Supply</option>
+                                        <option value="Regional / Export Distribution">Regional / Export Distribution</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="notes-input" class="block text-xs font-display font-bold uppercase tracking-wider text-forest-900 mb-1.5">
+                                    Order / Account Notes
+                                </label>
+                                <textarea id="notes-input" name="notes" rows="4" placeholder="Share required items, estimated quantities, delivery location, or account onboarding details..." class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-sm text-forest-900 focus:outline-none focus:border-forest-900"></textarea>
+                            </div>
+
+                            <!-- Error Message -->
+                            <div id="form-error-box" class="hidden p-4 rounded-xl bg-red-50 border border-red-200 text-red-800 text-sm font-medium">
+                                Please fill in your Company / Business Name, Contact Name, a valid Email Address, and Phone Number.
+                            </div>
+
+                            <!-- Confirmation Banner -->
+                            <div id="form-confirmation-box" class="hidden p-5 rounded-xl bg-forest-900 text-white border-l-4 border-l-amberbrand-500">
+                                <p id="confirmation-heading" class="font-display font-bold text-base text-amberbrand-400"></p>
+                                <p id="confirmation-text" class="text-sm text-gray-200 mt-1 leading-relaxed"></p>
+                            </div>
+
+                            <button type="submit" id="form-submit-btn" class="w-full py-4 px-6 rounded-xl bg-amberbrand-500 hover:bg-amberbrand-400 text-forest-900 font-display font-extrabold text-sm sm:text-base tracking-wide transition-colors shadow-sm">
+                                Submit Quote Request
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- 7. FOOTER: Clean Light Silver/White Wordmark + Amber (PTY) LTD        -->
+    <!-- ===================================================================== -->
+    <footer class="bg-[#111111] text-white border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 pb-10 border-b border-white/10">
+
+                <!-- Footer Brand Logo ('AR Distributors' light silver/white + '(PTY) LTD' amber gold) -->
+                <a href="#home" class="inline-flex flex-col focus:outline-none group" aria-label="AR Distributors (Pty) Ltd Footer Home">
+                    <span class="font-display font-extrabold text-gray-200 group-hover:text-white text-2xl sm:text-3xl tracking-tight leading-none">
+                        AR Distributors
+                    </span>
+                    <span class="font-display font-extrabold text-[#FFB800] text-xs sm:text-sm tracking-[0.2em] mt-1.5 leading-none">
+                        (PTY) LTD
+                    </span>
+                </a>
+
+                <!-- Tagline & Contact Quick Info -->
+                <div class="space-y-1.5 text-sm text-gray-300">
+                    <p class="font-display font-bold text-amberbrand-400">
+                        Delivering Quality Foods. Building Trusted Partnerships.
+                    </p>
+                    <p>
+                        South Africa &bull; <a href="mailto:sales@ardistributors.co.za" class="hover:text-amberbrand-400">sales@ardistributors.co.za</a> &bull; +27 XX XXX XXXX &bull; <a href="https://www.ardistributors.co.za" target="_blank" rel="noopener noreferrer" class="hover:text-amberbrand-400">www.ardistributors.co.za</a>
+                    </p>
+                </div>
+
+                <!-- Footer Navigation Links -->
+                <nav aria-label="Footer Navigation" class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-gray-400">
+                    <a href="#home" class="hover:text-amberbrand-500 transition-colors">Home</a>
+                    <a href="#how-to-order" class="hover:text-amberbrand-500 transition-colors">How to Order</a>
+                    <a href="#products" class="hover:text-amberbrand-500 transition-colors">Products</a>
+                    <a href="#services" class="hover:text-amberbrand-500 transition-colors">Services</a>
+                    <a href="#industries" class="hover:text-amberbrand-500 transition-colors">Industries</a>
+                    <a href="#about" class="hover:text-amberbrand-500 transition-colors">About</a>
+                    <a href="#quote" class="hover:text-amberbrand-500 transition-colors">Quote</a>
+                </nav>
+            </div>
+
+            <div class="pt-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-gray-400">
+                <p>
+                    &copy; <span id="footer-year">2026</span> AR Distributors (Pty) Ltd. All rights reserved.
+                </p>
+                <a href="https://www.otpromarketplace.biz/store/ar-distributors/" target="_blank" rel="noopener noreferrer" class="text-amberbrand-400 hover:text-amberbrand-300 font-semibold">
+                    AR Distributors Online Store &nearr;
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- TYPED ES6+ MODULE SCRIPT (JSDoc Types, JSON Loader, Render & State)   -->
+    <!-- ===================================================================== -->
+    <script type="module">
+        /**
+         * @typedef {Object} PillarItem
+         * @property {string} title
+         * @property {string} description
+         */
+
+        /**
+         * @typedef {Object} ValueItem
+         * @property {string} number
+         * @property {string} title
+         * @property {string} description
+         */
+
+        /**
+         * @typedef {Object} ProductCategory
+         * @property {string} code
+         * @property {string} name
+         * @property {string[]} items
+         * @property {string} onlineNote
+         * @property {string} bulkNote
+         */
+
+        /**
+         * @typedef {Object} ServiceItem
+         * @property {string} title
+         * @property {string} description
+         * @property {boolean} featured
+         */
+
+        /**
+         * @typedef {Object} IndustryGroup
+         * @property {string} name
+         * @property {'forest'|'amber'} accent
+         * @property {string[]} sectors
+         */
+
+        /**
+         * @typedef {Object} SiteDataset
+         * @property {string} storefrontUrl
+         * @property {PillarItem[]} pillars
+         * @property {ValueItem[]} values
+         * @property {ProductCategory[]} categories
+         * @property {ServiceItem[]} services
+         * @property {IndustryGroup[]} industries
+         * @property {string[]} guarantees
+         */
+
+        /**
+         * Safely parses embedded JSON site data.
+         * @returns {SiteDataset}
+         */
+        function loadSiteData() {
+            const rawElement = document.getElementById('ard-site-data');
+            if (!rawElement || !rawElement.textContent) {
+                throw new Error('Embedded JSON data block #ard-site-data not found.');
+            }
+            return /** @type {SiteDataset} */ (JSON.parse(rawElement.textContent));
+        }
+
+        /**
+         * Escapes text values before inserting into dynamic HTML templates.
+         * @param {string} value
+         * @returns {string}
+         */
+        function escapeHtml(value) {
+            return String(value)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+
+        /** @type {SiteDataset} */
+        const siteData = loadSiteData();
+
+        /** @type {{ activeCategory: string, formMode: 'quote' | 'customer' }} */
+        const uiState = {
+            activeCategory: 'all',
+            formMode: 'quote'
+        };
+
+        /**
+         * Renders the 4 hero pillars from JSON data.
+         * @param {PillarItem[]} pillars
+         */
+        function renderPillars(pillars) {
+            const container = document.getElementById('hero-pillars-grid');
+            if (!container) return;
+
+            container.innerHTML = pillars.map((pillar) => `
+                <div class="bg-forest-800/80 border border-white/10 rounded-xl p-5 border-l-4 border-l-amberbrand-500">
+                    <h2 class="font-display font-bold text-white text-base">${escapeHtml(pillar.title)}</h2>
+                    <p class="text-sm text-gray-300 mt-1.5 leading-relaxed">${escapeHtml(pillar.description)}</p>
+                </div>
+            `).join('');
+        }
+
+        /**
+         * Renders the 5 numbered company values from JSON data.
+         * @param {ValueItem[]} values
+         */
+        function renderValues(values) {
+            const container = document.getElementById('values-grid');
+            if (!container) return;
+
+            container.innerHTML = values.map((val, idx) => {
+                const spanClass = idx === values.length - 1 ? 'sm:col-span-2 lg:col-span-1' : '';
+                return `
+                    <div class="surface-card bg-white rounded-xl p-6 border border-gray-200 ${spanClass}">
+                        <span class="font-display font-extrabold text-2xl text-amberbrand-600 block mb-2">${escapeHtml(val.number)}</span>
+                        <h4 class="font-display font-bold text-lg text-forest-900 mb-2">${escapeHtml(val.title)}</h4>
+                        <p class="text-sm text-gray-600 leading-relaxed">${escapeHtml(val.description)}</p>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        /**
+         * Renders filterable product category cards from JSON data.
+         * @param {ProductCategory[]} categories
+         * @param {string} activeFilter
+         * @param {string} storefrontUrl
+         */
+        function renderProducts(categories, activeFilter, storefrontUrl) {
+            const container = document.getElementById('products-grid');
+            if (!container) return;
+
+            const filtered = activeFilter === 'all'
+                ? categories
+                : categories.filter((cat) => cat.name === activeFilter);
+
+            container.innerHTML = filtered.map((cat) => {
+                const listMarkup = cat.items.map((item) => `
+                    <li class="flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 rounded-full bg-amberbrand-500 shrink-0"></span>
+                        <span>${escapeHtml(item)}</span>
+                    </li>
+                `).join('');
+
+                return `
+                    <article class="surface-card bg-white rounded-2xl p-8 border border-gray-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-md bg-amberbrand-500/20 text-forest-900 font-display font-extrabold text-[11px] uppercase tracking-wider">
+                                    STANDARD PACK (ONLINE STORE)
+                                </span>
+                                <span class="text-xs font-display font-bold text-gray-400">${escapeHtml(cat.code)}</span>
+                            </div>
+                            <h3 class="font-display font-extrabold text-2xl text-forest-900 mb-4">${escapeHtml(cat.name)}</h3>
+                            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm font-medium text-gray-700 mb-6">
+                                ${listMarkup}
+                            </ul>
+
+                            <div class="p-4 rounded-xl bg-sage border border-forest-900/10 mb-6 text-xs text-gray-700 leading-relaxed space-y-1.5">
+                                <p><span class="font-display font-extrabold uppercase tracking-wider text-forest-900">Standard Packs:</span> ${escapeHtml(cat.onlineNote)}</p>
+                                <p><span class="font-display font-extrabold uppercase tracking-wider text-forest-900">Bulk &amp; Pallet Quote:</span> ${escapeHtml(cat.bulkNote)}</p>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-gray-100 flex flex-col sm:flex-row gap-3">
+                            <a href="${escapeHtml(storefrontUrl)}" target="_blank" rel="noopener noreferrer" class="flex-1 px-4 py-3 rounded-lg bg-forest-900 hover:bg-forest-800 text-amberbrand-500 font-display font-bold text-xs sm:text-sm text-center transition-colors">
+                                Buy Standard Packs Online &nearr;
+                            </a>
+                            <button type="button" data-quote-category="${escapeHtml(cat.name)}" class="quote-category-btn flex-1 px-4 py-3 rounded-lg bg-amberbrand-500 hover:bg-amberbrand-400 text-forest-900 font-display font-bold text-xs sm:text-sm text-center transition-colors">
+                                Inquire for Bulk Pricing
+                            </button>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+
+            container.querySelectorAll('.quote-category-btn').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const catName = btn.getAttribute('data-quote-category') || 'Meat Products';
+                    selectCategoryAndQuote(catName);
+                });
+            });
+        }
+
+        /**
+         * Renders services from JSON data.
+         * @param {ServiceItem[]} services
+         */
+        function renderServices(services) {
+            const container = document.getElementById('services-grid');
+            if (!container) return;
+
+            container.innerHTML = services.map((service) => {
+                const surfaceClass = service.featured
+                    ? 'bg-sage border-forest-900/15 md:col-span-2 lg:col-span-2'
+                    : 'bg-alabaster border-gray-200';
+                const descColor = service.featured ? 'text-gray-700' : 'text-gray-600';
+
+                return `
+                    <div class="surface-card rounded-2xl p-7 border ${surfaceClass}">
+                        <span class="inline-block w-10 h-1 bg-amberbrand-500 rounded-full mb-4"></span>
+                        <h3 class="font-display font-bold text-xl text-forest-900 mb-2">${escapeHtml(service.title)}</h3>
+                        <p class="text-sm sm:text-base ${descColor} leading-relaxed">${escapeHtml(service.description)}</p>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        /**
+         * Renders industries served from JSON data.
+         * @param {IndustryGroup[]} industries
+         */
+        function renderIndustries(industries) {
+            const container = document.getElementById('industries-grid');
+            if (!container) return;
+
+            container.innerHTML = industries.map((group) => {
+                const borderTop = group.accent === 'amber' ? 'border-t-amberbrand-500' : 'border-t-forest-900';
+                const listHtml = group.sectors.map((sector) => `<li>&bull; ${escapeHtml(sector)}</li>`).join('');
+
+                return `
+                    <div class="surface-card bg-alabaster rounded-2xl p-7 border border-gray-200 border-t-4 ${borderTop}">
+                        <h3 class="font-display font-extrabold text-xl text-forest-900 mb-4">${escapeHtml(group.name)}</h3>
+                        <ul class="space-y-2.5 text-sm font-medium text-gray-700">
+                            ${listHtml}
+                        </ul>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        /**
+         * Renders the 8 operational guarantees from JSON data.
+         * @param {string[]} guarantees
+         */
+        function renderGuarantees(guarantees) {
+            const container = document.getElementById('guarantees-grid');
+            if (!container) return;
+
+            container.innerHTML = guarantees.map((item) => `
+                <div class="flex items-center gap-3 p-3.5 rounded-xl bg-forest-900/70 border border-white/5">
+                    <span class="check-badge"></span>
+                    <span class="text-sm font-medium text-gray-100">${escapeHtml(item)}</span>
+                </div>
+            `).join('');
+        }
+
+        /**
+         * Updates the Quote / Customer form mode.
+         * @param {'quote' | 'customer'} mode
+         */
+        function setFormMode(mode) {
+            uiState.formMode = mode;
+
+            const quoteBtn = document.getElementById('tab-btn-quote');
+            const customerBtn = document.getElementById('tab-btn-customer');
+            const titleEl = document.getElementById('quote-form-title');
+            const subtitleEl = document.getElementById('quote-form-subtitle');
+            const modeValue = /** @type {HTMLInputElement | null} */ (document.getElementById('form-mode-value'));
+            const submitBtn = document.getElementById('form-submit-btn');
+
+            document.getElementById('form-error-box')?.classList.add('hidden');
+            document.getElementById('form-confirmation-box')?.classList.add('hidden');
+
+            if (mode === 'customer') {
+                if (customerBtn) customerBtn.className = 'py-3 px-4 rounded-lg font-display font-bold text-sm bg-forest-900 text-amberbrand-500 transition-colors';
+                if (quoteBtn) quoteBtn.className = 'py-3 px-4 rounded-lg font-display font-bold text-sm text-forest-900 hover:bg-white/70 transition-colors';
+                if (titleEl) titleEl.textContent = 'Become an AR Distributors Customer';
+                if (subtitleEl) subtitleEl.textContent = 'Apply for a trade or supply account with AR Distributors (Pty) Ltd.';
+                if (modeValue) modeValue.value = 'Become a Customer';
+                if (submitBtn) submitBtn.textContent = 'Submit Customer Application';
+            } else {
+                if (quoteBtn) quoteBtn.className = 'py-3 px-4 rounded-lg font-display font-bold text-sm bg-forest-900 text-amberbrand-500 transition-colors';
+                if (customerBtn) customerBtn.className = 'py-3 px-4 rounded-lg font-display font-bold text-sm text-forest-900 hover:bg-white/70 transition-colors';
+                if (titleEl) titleEl.textContent = 'Request a Bulk or Trade Quote';
+                if (subtitleEl) subtitleEl.textContent = 'Submit your product requirements, order volume, and delivery details for a tailored quote.';
+                if (modeValue) modeValue.value = 'Request a Quote';
+                if (submitBtn) submitBtn.textContent = 'Submit Quote Request';
+            }
+        }
+
+        /**
+         * Scrolls to #quote and optionally sets mode or volume tier.
+         * @param {'quote' | 'customer'} mode
+         * @param {string} [volumeOption]
+         */
+        function scrollToQuote(mode, volumeOption) {
+            setFormMode(mode || 'quote');
+            if (volumeOption) {
+                const volumeSelect = /** @type {HTMLSelectElement | null} */ (document.getElementById('volume-select'));
+                if (volumeSelect) {
+                    for (let i = 0; i < volumeSelect.options.length; i += 1) {
+                        if (volumeSelect.options[i].value === volumeOption) {
+                            volumeSelect.selectedIndex = i;
+                            break;
+                        }
+                    }
+                }
+            }
+            document.getElementById('quote')?.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        /**
+         * Pre-selects a product category and focuses the quote form.
+         * @param {string} categoryName
+         */
+        function selectCategoryAndQuote(categoryName) {
+            setFormMode('quote');
+            const categorySelect = /** @type {HTMLSelectElement | null} */ (document.getElementById('category-select'));
+            if (categorySelect) {
+                for (let i = 0; i < categorySelect.options.length; i += 1) {
+                    if (categorySelect.options[i].value === categoryName) {
+                        categorySelect.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+            document.getElementById('quote')?.scrollIntoView({ behavior: 'smooth' });
+            window.setTimeout(() => {
+                document.getElementById('company-input')?.focus();
+            }, 450);
+        }
+
+        // Expose handlers used by inline HTML attributes
+        window.setFormMode = setFormMode;
+        window.scrollToQuote = scrollToQuote;
+        window.selectCategoryAndQuote = selectCategoryAndQuote;
+
+        // Initialize year
+        const yearEl = document.getElementById('footer-year');
+        if (yearEl) {
+            yearEl.textContent = String(new Date().getFullYear());
+        }
+
+        // Mobile navigation drawer
+        const drawerToggle = document.getElementById('mobile-menu-toggle');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+
+        function closeDrawer() {
+            mobileDrawer?.classList.add('hidden');
+            drawerToggle?.setAttribute('aria-expanded', 'false');
+        }
+        window.closeDrawer = closeDrawer;
+
+        drawerToggle?.addEventListener('click', () => {
+            if (!mobileDrawer) return;
+            const willOpen = mobileDrawer.classList.contains('hidden');
+            mobileDrawer.classList.toggle('hidden', !willOpen);
+            drawerToggle.setAttribute('aria-expanded', String(willOpen));
+        });
+
+        // Category tab event listeners
+        document.querySelectorAll('.product-filter-btn').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const selected = btn.getAttribute('data-filter') || 'all';
+                uiState.activeCategory = selected;
+
+                document.querySelectorAll('.product-filter-btn').forEach((b) => {
+                    b.className = 'product-filter-btn px-5 py-2.5 rounded-lg font-display font-bold text-sm bg-white text-forest-900 border border-gray-300 hover:border-forest-900 transition-colors';
+                });
+                btn.className = 'product-filter-btn px-5 py-2.5 rounded-lg font-display font-bold text-sm bg-forest-900 text-amberbrand-500 transition-colors';
+
+                renderProducts(siteData.categories, uiState.activeCategory, siteData.storefrontUrl);
+            });
+        });
+
+        // Trade form validation & submission summary
+        document.getElementById('trade-form')?.addEventListener('submit', (event) => {
+            event.preventDefault();
+
+            const company = /** @type {HTMLInputElement | null} */ (document.getElementById('company-input'))?.value.trim() || '';
+            const contactName = /** @type {HTMLInputElement | null} */ (document.getElementById('name-input'))?.value.trim() || '';
+            const email = /** @type {HTMLInputElement | null} */ (document.getElementById('email-input'))?.value.trim() || '';
+            const phone = /** @type {HTMLInputElement | null} */ (document.getElementById('phone-input'))?.value.trim() || '';
+            const category = /** @type {HTMLSelectElement | null} */ (document.getElementById('category-select'))?.value || 'Meat Products';
+            const volume = /** @type {HTMLSelectElement | null} */ (document.getElementById('volume-select'))?.value || 'Full Pallet / Multi-Pallet Load';
+            const mode = /** @type {HTMLInputElement | null} */ (document.getElementById('form-mode-value'))?.value || 'Request a Quote';
+
+            const errorBox = document.getElementById('form-error-box');
+            const confirmBox = document.getElementById('form-confirmation-box');
+            const confirmHeading = document.getElementById('confirmation-heading');
+            const confirmText = document.getElementById('confirmation-text');
+
+            const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+            if (!company || !contactName || !validEmail || !phone) {
+                confirmBox?.classList.add('hidden');
+                errorBox?.classList.remove('hidden');
+                return;
+            }
+
+            errorBox?.classList.add('hidden');
+            if (confirmHeading) {
+                confirmHeading.textContent = `${mode} Confirmed — ${company}`;
+            }
+            if (confirmText) {
+                confirmText.textContent = `Thank you, ${contactName}. Your ${volume} enquiry for ${category} has been prepared for AR Distributors (sales@ardistributors.co.za). Our team will follow up at ${email} or ${phone}.`;
+            }
+            confirmBox?.classList.remove('hidden');
+
+            /** @type {HTMLFormElement | null} */ (document.getElementById('trade-form'))?.reset();
+            const modeHidden = /** @type {HTMLInputElement | null} */ (document.getElementById('form-mode-value'));
+            if (modeHidden) modeHidden.value = mode;
+        });
+
+        // Initial data-driven render
+        renderPillars(siteData.pillars);
+        renderValues(siteData.values);
+        renderProducts(siteData.categories, uiState.activeCategory, siteData.storefrontUrl);
+        renderServices(siteData.services);
+        renderIndustries(siteData.industries);
+        renderGuarantees(siteData.guarantees);
+    </script>
+</body>
+</html>
